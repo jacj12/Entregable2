@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #1d4ed8; /* Azul para la municipalidad */
+  --color-secondary: #0f172a;
+}
+
+body {
+  @apply bg-gray-50 text-gray-900;
+}
